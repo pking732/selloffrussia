@@ -1,0 +1,21 @@
+.logo {
+  display: flex;
+  align-items: center;
+  height: 50px;
+}
+
+.logo svg {
+  height: 100%;
+  width: auto;
+  max-width: 180px;
+}
+
+@media (min-width: 768px) {
+  .logo {
+    height: 60px;
+  }
+
+  .logo svg {
+    max-width: 220px;
+  }
+}

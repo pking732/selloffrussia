@@ -1,0 +1,29 @@
+.contact-map {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  background-color: var(--color-gray-dark);
+  border-radius: var(--radius-lg);
+}
+
+.contact-map__svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.contact-map__region {
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.contact-map__region:hover {
+  filter: brightness(1.2);
+}
+
+@media (min-width: 768px) {
+  .contact-map {
+    padding: var(--spacing-xl);
+  }
+}

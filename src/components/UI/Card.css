@@ -1,0 +1,31 @@
+.card {
+  background-color: var(--color-gray-dark);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  width: 100%;
+}
+
+.card--outlined {
+  background-color: transparent;
+  border: 2px solid var(--color-gray);
+}
+
+.card--elevated {
+  background-color: var(--color-gray-dark);
+  box-shadow: var(--shadow-xl);
+}
+
+.card--outlined:hover {
+  border-color: var(--color-red);
+}
+
+.card--elevated:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: var(--spacing-xl);
+  }
+}

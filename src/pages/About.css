@@ -1,0 +1,99 @@
+.about-page {
+  padding: var(--spacing-3xl) 0;
+}
+
+.about-page__header {
+  text-align: center;
+  margin-bottom: var(--spacing-3xl);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: var(--spacing-lg) var(--spacing-md);
+}
+
+.about-page__title {
+  font-size: var(--font-size-5xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  margin-bottom: var(--spacing-lg);
+  line-height: var(--line-height-tight);
+}
+
+.about-page__subtitle {
+  font-size: var(--font-size-xl);
+  color: var(--color-gray-light);
+  line-height: var(--line-height-relaxed);
+}
+
+.about-page__content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-page__section {
+  margin-bottom: var(--spacing-3xl);
+  text-align: center;
+}
+
+.about-page__section-title {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  margin-bottom: var(--spacing-lg);
+}
+
+.about-page__text {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-light);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--spacing-md);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.about-page__values {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-3xl);
+}
+
+.value-card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.value-card__icon {
+  color: var(--color-red);
+  margin-bottom: var(--spacing-sm);
+}
+
+.value-card__title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-white);
+  margin-bottom: var(--spacing-xs);
+}
+
+.value-card__description {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-light);
+  line-height: var(--line-height-relaxed);
+}
+
+@media (min-width: 768px) {
+  .about-page__values {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-page__values {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
